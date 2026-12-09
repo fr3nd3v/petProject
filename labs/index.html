@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Три практикума по JavaScript</title>
+  <link rel="stylesheet" href="style.css">
+  <script type="module" src="main.js"></script>
+</head>
+<body>
+  <main>
+    <h1>Три практикума<br>по JavaScript</h1>
+    <div class="grid">
+      <section>
+        <h2>Учебный таймер</h2>
+        <form id="timer">
+          <label for="minutes">Минуты</label>
+          <input id="minutes" type="number" min="1" max="90" value="25" required>
+          <p id="clock" role="timer">25:00</p>
+          <button id="toggle">Старт</button>
+          <button id="reset" type="button">Сброс</button>
+        </form>
+        <p id="timer-status" role="status"></p>
+      </section>
+      <section>
+        <h2>Устный счёт</h2>
+        <form id="math">
+          <label id="question" for="answer"></label>
+          <input id="answer" type="number" required>
+          <button>Проверить</button>
+          <button id="skip" type="button">Следующий</button>
+        </form>
+        <p id="score">Решено: 0</p>
+        <p id="math-status" role="status"></p>
+      </section>
+      <section>
+        <h2>Количество слов</h2>
+        <label for="copy">Текст</label>
+        <textarea id="copy" rows="5" placeholder="Напишите или вставьте текст"></textarea>
+        <p id="stats" role="status">0 слов · 0 символов</p>
+      </section>
+    </div>
+  </main>
+</body>
+</html>

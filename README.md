@@ -14,8 +14,12 @@ Here will be presented mostly the projects I use to teach js, project previews c
 
 ## TipCalulater 
 
-## ValidationForm (PHP + JS)
-authorization and registration in php and js
+## ValidationForm
+[Учебная форма](validationForm/index.html) проверяет поля локально в браузере.
 
 
 ## boxRadiusGenerator
+
+## Новые практикумы
+
+[Открыть практикумы](labs/index.html): учебный таймер с паузой, устный счёт и счётчик слов. Все три работают без сервера в современном браузере. Для запуска через HTTP выполните `python3 -m http.server 8000` из корня и откройте http://localhost:8000/labs/.
